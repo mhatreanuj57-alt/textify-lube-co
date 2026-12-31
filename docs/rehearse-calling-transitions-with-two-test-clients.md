@@ -23,3 +23,9 @@ The outgoing ringing state should end. A later invitation should be distinguisha
 Accept a video call on the second client and observe both previews.
 
 Check local and remote video are distinguishable and that the connected state agrees on both peers.
+
+## Check caller cancellation
+
+End a test call before the recipient answers.
+
+Confirm the incoming invitation disappears and a delayed interaction cannot reopen the ended session.

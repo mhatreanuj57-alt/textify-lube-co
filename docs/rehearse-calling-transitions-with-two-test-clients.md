@@ -17,3 +17,9 @@ Compare outgoing and incoming indicators. Neither client should claim a connecte
 Decline an incoming staging call and observe both clients.
 
 The outgoing ringing state should end. A later invitation should be distinguishable from the declined one.
+
+## Trace successful video setup
+
+Accept a video call on the second client and observe both previews.
+
+Check local and remote video are distinguishable and that the connected state agrees on both peers.

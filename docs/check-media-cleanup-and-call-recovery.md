@@ -17,3 +17,9 @@ Check audio continues and the remote client receives one current video stream af
 End a call with no other capture sessions open and inspect the browser capture indicator.
 
 Check both clients release the media devices after teardown. Record any lingering indicator separately.
+
+## Check conversation navigation
+
+Leave the call view during a test and return to the conversation.
+
+Compare the overlay and actual connection state. Look for duplicate incoming handlers or stale previews.

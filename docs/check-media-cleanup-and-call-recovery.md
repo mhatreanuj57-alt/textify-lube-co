@@ -23,3 +23,9 @@ Check both clients release the media devices after teardown. Record any lingerin
 Leave the call view during a test and return to the conversation.
 
 Compare the overlay and actual connection state. Look for duplicate incoming handlers or stale previews.
+
+## Repeat a completed call
+
+Complete two short calls in sequence between the same test peers.
+
+Verify the second call has fresh controls and a single remote stream. Ending it should clear both clients again.

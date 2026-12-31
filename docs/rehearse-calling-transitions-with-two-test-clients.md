@@ -5,3 +5,9 @@
 Use two consenting test accounts in separate browser profiles on a staging instance. Open the same conversation.
 
 Verify the displayed caller and recipient before starting a test call. Use synthetic media where available.
+
+## Observe an audio invitation
+
+Start an audio call between the test profiles and pause before accepting.
+
+Compare outgoing and incoming indicators. Neither client should claim a connected call yet.

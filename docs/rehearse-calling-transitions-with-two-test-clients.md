@@ -11,3 +11,9 @@ Verify the displayed caller and recipient before starting a test call. Use synth
 Start an audio call between the test profiles and pause before accepting.
 
 Compare outgoing and incoming indicators. Neither client should claim a connected call yet.
+
+## Check a declined invitation
+
+Decline an incoming staging call and observe both clients.
+
+The outgoing ringing state should end. A later invitation should be distinguishable from the declined one.
